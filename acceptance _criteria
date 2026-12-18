@@ -1,0 +1,78 @@
+User Stories and Acceptance Criteria
+1. User Registration
+
+User Story:
+As a user, I want to register an account so that I can access the HOAS system.
+
+Acceptance Criteria:
+
+    The system should allow users to enter their name, email, password, and contact number.
+    The system should validate all required fields.
+    The email address must be unique.
+    The system should display a success message after registration.
+    The user should be able to log in using registered credentials.
+
+2. User Login
+
+User Story:
+As a registered user, I want to log in so that I can securely access my account.
+
+Acceptance Criteria:
+
+    The system should accept a valid email and password.
+    The system should display an error message for incorrect credentials.
+    The system should prevent access to unauthorized users.
+    The system should provide a logout option.
+    The user should be redirected to the dashboard after successful login.
+
+3. Room Management
+
+User Story:
+As an administrator, I want to manage room details so that I can maintain accurate room information.
+
+Acceptance Criteria:
+
+    The administrator should be able to add new rooms.
+    The administrator should be able to update room details.
+    The administrator should be able to delete room records.
+    The system should display room availability.
+    Each room should have a unique room ID.
+
+4. Room Booking
+
+User Story:
+As a user, I want to book an available room so that I can reserve accommodation.
+
+Acceptance Criteria:
+
+    Users should be able to view available rooms.
+    Users should be able to select a room.
+    The system should allow users to enter check-in and check-out dates.
+    The system should prevent double booking.
+    The system should display a booking confirmation after successful reservation.
+
+5. Payment Management
+
+User Story:
+As a user, I want to make payments online so that I can complete my room booking.
+
+Acceptance Criteria:
+
+    The system should display the total booking amount.
+    Users should be able to select an available payment method.
+    The system should verify payment status.
+    The system should generate a payment receipt.
+    The system should display successful or failed payment notifications.
+
+6. Booking Management
+
+User Story:
+As an administrator, I want to manage customer bookings so that I can track and control reservations.
+
+Acceptance Criteria:
+
+    The administrator should be able to view all bookings.
+    The administrator should be able to approve or reject bookings.
+    The administrator should be able to cancel bookings.
+    The system should update room availability after cancellation.
+    Users should receive booking status notifications.
