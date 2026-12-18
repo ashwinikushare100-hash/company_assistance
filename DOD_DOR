@@ -1,0 +1,15 @@
+Definition of Done (DoD)
+
+Definition of Done (DoD) is a checklist of criteria that must be fulfilled before a user story can be considered complete. It ensures that the work meets the required quality standards and is ready for delivery to the customer.
+Definition of Done (DoD) Checklist
+
+A user story is considered complete only when all the following points are fulfilled:
+
+    Requirements Completed: All the tasks and requirements mentioned in the user story have been implemented.
+    Code Reviewed: The code has been reviewed by another team member and approved.
+    Testing Completed: All necessary unit and integration tests have been performed successfully.
+    No Critical Bugs: There are no open critical or high-priority bugs related to the user story.
+    Acceptance Criteria Met: All acceptance criteria defined for the user story have been satisfied.
+    Documentation Updated: Relevant technical and user documentation has been updated.
+    Quality Standards Met: The code follows the team's coding standards and best practices.
+    Product Owner Approval: The Product Owner has reviewed and accepted the completed user story.
